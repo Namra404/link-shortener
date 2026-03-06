@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - shortener_data:/app/data
+    environment:
+      DATABASE_URL: sqlite:////app/data/shortener.db
+
+volumes:
+  shortener_data:

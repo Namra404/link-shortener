@@ -1,0 +1,12 @@
+# API (без PostgreSQL — для образа по умолчанию и SQLite)
+fastapi>=0.109.0,<0.115.0
+uvicorn[standard]>=0.27.0
+sqlalchemy>=2.0.25
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+python-multipart>=0.0.9
+
+# тестирование
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0
